@@ -5,9 +5,33 @@
     <string name="setup_fragment_label">Setup</string>
     <string name="target_fragment_label">Carrier Vanity Name</string>
 
-    <string name="next">Continue</string>
+    <string name="next">Conceder permiso a Shizuku</string>
+    <string name="continue_adb_mode">Continuar sin Shizuku (modo ADB)</string>
 
     <string name="shizuku_intro">
-        To use this app you need Shizuku. If it\'s installed, you will be asked to grant this app permissions.\n\nKeep in mind that anything using Shizuku might potentially cause harm to your device (and the data on it). I\'m not responsible for any damage that might be caused by this app.\n\nYou have been warned.
+        Esta versión adaptada para Android 17 usa Instrumentation + UiAutomation para cambiar únicamente el nombre del operador en memoria (sin tocar el código ISO del país ni la configuración VoLTE).\n\nEl cambio no es permanente y se restaura al reiniciar el teléfono.\n\nPuedes usar Shizuku para aplicarlo con un toque, o continuar en modo ADB para copiar el comando y ejecutarlo desde un PC.
     </string>
+
+    <string name="shizuku_status_waiting">Esperando a Shizuku…</string>
+    <string name="shizuku_status_ready">Shizuku detectado. Pulsa el botón para conceder permiso.</string>
+
+    <string name="carrier_only_note">Solo modifica el nombre visible del operador (no toca el código ISO del país). No es persistente: se pierde al reiniciar.</string>
+    <string name="hint_vanity_name">Nuevo nombre del operador</string>
+    <string name="btn_set">Aplicar</string>
+    <string name="btn_reset">Restaurar</string>
+    <string name="btn_copy_adb">Copiar comando ADB</string>
+    <string name="btn_refresh">Refrescar</string>
+
+    <string name="sim_label_format">SIM %1$d (%2$s, subId=%3$d)</string>
+    <string name="no_sim_detected">No se detectó ninguna SIM activa</string>
+    <string name="sim_refreshed">SIMs actualizadas</string>
+
+    <string name="error_empty_name">Escribe un nombre de operador</string>
+    <string name="status_connecting_shizuku">Conectando con Shizuku UserService…</string>
+    <string name="status_adb_only">Modo ADB: escribe el nombre (o déjalo vacío para restaurar) y pulsa \"Copiar comando ADB\".</string>
+    <string name="shizuku_not_connected_toast">Shizuku no está conectado; usa el comando ADB</string>
+    <string name="adb_command_copied">Comando ADB copiado al portapapeles</string>
+    <string name="toast_applied">Nombre cambiado a \"%1$s\"</string>
+    <string name="toast_reset">Nombre del operador restaurado</string>
+    <string name="toast_failed">Error al aplicar el cambio (ver detalle abajo)</string>
 </resources>
